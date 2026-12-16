@@ -1,5 +1,14 @@
 # pi-lab: I tried to use pi as a cryptographic key. Here's everything that happened instead.
 
+> **Erratum (December 2026):** zeros 201–300 in `data/zeta_zeros_1-2200.txt` were
+> saved at 16-digit float precision instead of ~36 digits. So the "Original 300
+> zeros" column in Act III, and the combined p = 0.07 that includes them, can't be
+> re-derived from this repo's data: rerunning the original-300 chi-square on this
+> file gives p = 0.017, not 0.004. Everything under "Reproduce everything" still
+> reproduces exactly, and the fresh-data replication (zeros 301–2200) is
+> unaffected. The 100,000-zero follow-up is in
+> [urban-garbanzo](https://github.com/juice699/urban-garbanzo).
+
 This repo is the record of an argument I had with an AI — one I lost in the most
 interesting way possible. It started with a hunch: pi's digits look random, we've
 computed trillions of them, so why not use them as a hash, a key, an obfuscation
