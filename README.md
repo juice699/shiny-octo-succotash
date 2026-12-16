@@ -1,5 +1,9 @@
 # pi-lab: I tried to use pi as a cryptographic key. Here's everything that happened instead.
 
+> **This project now lives at
+> [juice699/urban-garbanzo](https://github.com/juice699/urban-garbanzo),
+> where this repo is chapter 1, unchanged.**
+
 > **Erratum (December 2026):** zeros 201–300 in `data/zeta_zeros_1-2200.txt` were
 > saved at 16-digit float precision instead of ~36 digits. So the "Original 300
 > zeros" column in Act III, and the combined p = 0.07 that includes them, can't be
